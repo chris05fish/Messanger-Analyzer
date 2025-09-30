@@ -1,0 +1,40 @@
+# Privacy Policy for Message Analyzer
+
+**Last Updated:** [Current Date]
+
+## Overview
+Message Analyzer is a Chrome extension that helps users analyze conversations using AI.
+
+## Data Collection and Storage
+- **API Keys:** Your OpenAI API key is stored locally in your browser using Chrome's storage API. It never leaves your device or gets transmitted to our servers.
+- **Conversations:** Messages you paste into the extension are sent directly from your browser to OpenAI's API for analysis. We do not store, collect, or have access to your conversations.
+- **No Tracking:** We do not use analytics, tracking pixels, or collect any personal information.
+
+## Third-Party Services
+This extension uses OpenAI's API to analyze text. When you use the extension:
+- Your messages are sent to OpenAI for processing
+- OpenAI's privacy policy applies: https://openai.com/privacy
+- You control what data is sent by choosing what to paste into the extension
+
+## Data Security
+- All data storage is local to your browser
+- We have no servers that store your information
+- Your API key is stored securely using Chrome's built-in storage mechanisms
+
+## Your Rights
+- You can delete your stored API key at any time by removing the extension
+- You control what messages are analyzed
+- No data is shared with third parties except OpenAI (as required for the service)
+
+## Changes to This Policy
+We may update this privacy policy from time to time. Any changes will be posted with an updated date.
+
+## Contact
+For questions about this privacy policy, contact: [Your Email]
+
+---
+
+**Developer Information:**
+- Extension Name: Message Analyzer
+- Developer: [Your Name/Company]
+- Contact: [Your Email]
