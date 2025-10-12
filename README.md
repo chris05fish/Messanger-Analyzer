@@ -10,6 +10,8 @@ Transform chaotic message threads into actionable insights with instant summarie
 
 ---
 
+https://chromewebstore.google.com/detail/message-analyzer/beaniagjnffhflmfpogajnbnckggajbk?authuser=0&hl=en&pli=1
+
 ## ✨ Features
 
 ### 📋 **Instant Summaries**
